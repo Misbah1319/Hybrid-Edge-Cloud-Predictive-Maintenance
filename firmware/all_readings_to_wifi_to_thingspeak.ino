@@ -25,7 +25,7 @@
 
 const char* ssid = "YOUR_WIFI_NAME";
 const char* password = "YOUR_WIFI_PASSWORD";
-unsigned long channelID = YOUR_CHANNEL_ID;
+unsigned long channelID = 0;
 const char* writeAPIKey = "YOUR_THINGSPEAK_WRITE_API_KEY";
 
 WiFiClient client;
