@@ -23,15 +23,10 @@
 // WiFi Credentials
 // =====================================================
 
-const char* ssid = "Redmi Note 13 5G";
-const char* password = "misba1234";
-
-// =====================================================
-// ThingSpeak Configuration
-// =====================================================
-
-unsigned long channelID = 3409328;
-const char* writeAPIKey = "CNHTBE2Y0A4CTYAB";
+const char* ssid = "YOUR_WIFI_NAME";
+const char* password = "YOUR_WIFI_PASSWORD";
+unsigned long channelID = YOUR_CHANNEL_ID;
+const char* writeAPIKey = "YOUR_THINGSPEAK_WRITE_API_KEY";
 
 WiFiClient client;
 
